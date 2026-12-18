@@ -19,4 +19,4 @@ how to prevent:
 - limit failed login attempts, log and alert
 - server-side secure session manager, new random session id after login
 
-![[../assets/Pasted image 20261212204636.png]]
+![Screenshot](../assets/Pasted%20image%2020261212204636.png)

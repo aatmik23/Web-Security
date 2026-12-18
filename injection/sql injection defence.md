@@ -7,4 +7,4 @@ defence 1: parameterized statements
 
 defence 2: sanitizing input
 
-![[../assets/Pasted image 20261212203329.png]]
+![Screenshot](../assets/Pasted%20image%2020261212203329.png)
